@@ -1,20 +1,18 @@
 package dev.need.Cadastro;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
+import jakarta.persistence.*;
 
 @Entity
+@Table (name = "tb_cadastro")
 public class PecaModel {
 
 
     @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
-    Long id;
-    String codigo;
-    String descricao;
-    String locacao;
+    @GeneratedValue(strategy = GenerationType.IDENTITY) // Aqui escolhe a estrategia da criação
+    private Long id;
+    private String codigo;
+    private String descricao;
+    private String locacao;
 
     public PecaModel() {
     }
