@@ -7,7 +7,7 @@ import org.springframework.web.bind.annotation.RestController;
 
 @RequestMapping
 @RestController
-public class Controller {
+public class PecaController {
 
     @GetMapping("/cadastro")
     public String cadastro(){
