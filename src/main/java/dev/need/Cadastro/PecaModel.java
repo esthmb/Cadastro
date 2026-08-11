@@ -9,6 +9,7 @@ public class PecaModel {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY) // Aqui escolhe a estrategia da criação
+  
     private Long id;
     private String codigo;
     private String descricao;
