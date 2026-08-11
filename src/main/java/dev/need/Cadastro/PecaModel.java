@@ -1,11 +1,9 @@
 package dev.need.Cadastro;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
+import jakarta.persistence.*;
 
 @Entity
+@Table (name = "tb_cadastro")
 public class PecaModel {
 
 
@@ -16,12 +14,6 @@ public class PecaModel {
     private String codigo;
     private String descricao;
     private String locacao;
-
-    Long id;
-    String codigo;
-    String descricao;
-    String locacao;
-
 
     public PecaModel() {
     }
