@@ -17,12 +17,6 @@ public class PecaModel {
     private String descricao;
     private String locacao;
 
-    Long id;
-    String codigo;
-    String descricao;
-    String locacao;
-
-
     public PecaModel() {
     }
 
