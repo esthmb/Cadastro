@@ -1,4 +1,4 @@
-package dev.need.Cadastro;
+package dev.need.Cadastro.Pecas;
 
 
 import org.springframework.web.bind.annotation.GetMapping;
